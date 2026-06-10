@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman Game</title>
+    <link rel="stylesheet" href="../css/hangman.css">
+    <script src="../js/hangman.js" defer></script>
+</head>
+<body>
+    <section class="modal">
+        <section class="cont">
+            <img src="../image/lost.gif" alt="">
+            <h2>Game Over!</h2>
+            <p>The correct word was: <b>painting</b></p>
+            <button class="play_again">play again</button>
+        </section>
+    </section>
+    <header>
+        <h1>Hangman</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="propos.html">À propos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="container">
+            <section class="hangman_box">
+                <img src="../image/hangman-0.svg" alt="hangmanImage">
+                <h3>hangman Game</h3>
+            </section>
+            <section class="game_box">
+                <ul class="world_display">
+                </ul>
+                <h4 class="hint_text">
+                    Hint:
+                    <b>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</b>
+                </h4>
+                <h4 class="guesses_text">Incorrect : <b>0/6</b></h4>
+                <section class="keyboard">
+                </section>
+            </section>
+        </section>
+    </main>
+</body>
+</html>

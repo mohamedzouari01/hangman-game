@@ -1,0 +1,22 @@
+[
+    {"word": "ordinateur", "hint": "Machine utilisée pour programmer et travailler"},
+    {"word": "bouteille", "hint": "Objet pour contenir de l’eau ou des boissons"},
+    {"word": "soleil", "hint": "Étoile au centre de notre système"},
+    {"word": "chaise", "hint": "Objet sur lequel on s’assoit"},
+    {"word": "montagne", "hint": "Relief très élevé sur la Terre"},
+    {"word": "hopital", "hint": "Lieu où l’on soigne les gens"},
+    {"word": "pyramide", "hint": "Monument célèbre d’Égypte"},
+    {"word": "avion", "hint": "Moyen de transport qui vole"},
+    {"word": "cahier", "hint": "Objet utilisé pour écrire des notes"},
+    {"word": "cle", "hint": "Objet pour ouvrir une porte"},
+    {"word": "fromage", "hint": "Produit laitier souvent mangé en France"},
+    {"word": "jardin", "hint": "Endroit où on plante des fleurs"},
+    {"word": "chocolat", "hint": "Friandise brune ou noire, très appréciée"},
+    {"word": "telephone", "hint": "Appareil pour communiquer à distance"},
+    {"word": "internet", "hint": "Réseau mondial de communication"},
+    {"word": "fenetre", "hint": "Ouverture dans un mur pour laisser entrer la lumière"},
+    {"word": "velo", "hint": "Moyen de transport à deux roues"},
+    {"word": "horloge", "hint": "Objet qui indique l’heure"},
+    {"word": "piratage", "hint": "Accès non autorisé à un système"},
+    {"word": "riviere", "hint": "Cours d’eau plus petit qu’un fleuve"}
+]

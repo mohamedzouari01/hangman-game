@@ -1,0 +1,188 @@
+body{
+    padding: 0;
+    margin: 0;
+
+}
+main{
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    justify-content: center;
+    min-height: 91vh;
+    background: url("../image/backgroundHangman.jpg") center/cover no-repeat;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 1px 30px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+}
+header h1{
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: #6A0FAD;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+}
+nav a{
+    text-decoration: none;
+    font-weight: 600;
+    color: #6A0FAD;
+    transition: 0.2s;
+    font-size: 1.19rem;
+}
+nav a:hover{
+    color: #9B59FF;
+}
+.container{
+    display: flex;
+    width: 850px;
+    gap: 70px;
+    align-items: flex-end;
+    background-color: #fff;
+    padding: 60px 40px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 2px gainsboro;
+}
+.hangman_box img{
+    max-width: 270px;
+}
+.hangman_box h3{
+    font-size: 1.5rem;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: cursive;
+}
+.game_box .world_display{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.world_display .letters{
+    width: 28px;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+    border-bottom: 3px solid black;
+}
+.world_display .letters.guessed{
+    background-color: transparent;
+    margin: -40px 0px 35px;
+    border-bottom: none;
+}
+.game_box h4{
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 500;
+    font-family: 'Courier New', Courier, monospace;
+}
+.game_box h4 b{
+    font-weight: 600;
+}
+.game_box .guesses_text b{
+    color: #ff0000;
+}
+.keyboard{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.keyboard button{
+    width: calc(100% / 9 - 5px);
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    background-color: #5E63BA;
+    color: #fff;
+    padding: 7px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.keyboard button:hover{
+    background-color: #7579c9;
+}
+.modal{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    top: 0;
+    left: 0;
+    position: fixed;
+    display: flex;
+    pointer-events: none;
+    z-index: 999;
+    opacity: 0;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.6s ease;
+}
+.modal.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+.modal .cont img{
+    width: 150px;
+    margin-bottom: 10px;
+}
+.modal .cont{
+    height: 300px;
+    background-color: #fff;
+    padding: 40px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    border-radius: 10px;
+}
+.modal .cont h2{
+    font-size: 1.53rem;
+}
+.modal p{
+    font-size: 1.15rem;
+    margin: 15px 0px 30px;
+    font-weight: 500px;
+}
+.modal p b{
+    color: #5E63BA;
+    font-weight: 600px;
+}
+.modal button{
+    border: none;
+    font-size: 1.1rem;
+    outline: none;
+    background-color: #5E63BA;
+    color: #fff;
+    padding: 10px 23px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.modal button:hover{
+    background-color: #7579c9;
+}
+.keyboard button.btn_success{
+    background-color: rgb(14, 154, 14);
+    opacity: 0.5;
+}
+.keyboard button.btn_wrong{
+    background-color: rgba(255, 99, 71, 0.5);
+}
+.keyboard button[disabled]{
+    pointer-events: none;
+    opacity: 0.6;
+}
+.world_display .letters.victory{
+    color: rgb(14, 154, 14);
+}

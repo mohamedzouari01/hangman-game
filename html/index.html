@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page d'Accueil</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+    <header>
+        <h1>Hangman</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="propos.html">À propos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="container">
+        <section id="welcomeCard">
+            <h2>Bienvenue dans le Hangman Game</h2>
+            <p>Devinez le mot avant que le pendu ne soit complet. Êtes-vous prêt ?</p>
+            <a href="hangman.html">Commencer une partie</a>
+        </section>
+    </section>
+    <section class="containerCard">
+        <h1>Pourquoi jouons-nous à hangman ?</h1>
+        <section class="cards">
+            <article class="card" style="background: url('../image/cerveau.jpg') center/cover no-repeat; display: flex; align-items: flex-end;">
+                <h3>Améliore ton vocabulaire et ta mémoire.</h3>
+            </article>
+            <article class="card" style="background: url('../image/logic.jpg') center/cover no-repeat; display: flex; align-items: flex-end;"><h3>Développe ta logique et tes réflexes.</h3></article>
+            <article class="card" style="background: url('../image/paint.jpg') center/cover no-repeat; display: flex; align-items: flex-end;"><h3>Un design moderne</h3></article>
+            <article class="card" style="background: url('../image/amuse.gif') center/cover no-repeat; display: flex; align-items: flex-end;"></article>
+        </section>
+    </section>
+    <section class="containerCard formulaire">
+        <h1>📘 Proposez un mot</h1>
+        <p>
+            Aidez-nous à enrichir le jeu en ajoutant un nouveau mot avec sa description !
+        </p>
+        <form id="proposerMotForm" action="#">
+            <p id="messageSucces"></p>
+            <label>Votre nom :</label>
+            <input type="text" id="nom" placeholder="Votre nom">
+            <span class="error n"></span>
+            <label>Votre email :</label>
+            <input type="email" id="email" placeholder="Votre email">
+            <span class="error e"></span>
+            <label>Mot proposé :</label>
+            <input type="text" id="mot" placeholder="Ex : soleil">
+            <span class="error m"></span>
+            <label>Description du mot :</label>
+            <textarea id="desc" placeholder="Décrivez brièvement votre mot..."></textarea>
+            <span class="error desc"></span>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    <section class="containerCard">
+        <h1>💡 Citation du jour</h1>
+        <p class="quote">"Chaque mot est un mystère à découvrir, un défi pour ton esprit."</p>
+    </section>
+    <script src="../js/index.js"></script>
+</body>
+</html>

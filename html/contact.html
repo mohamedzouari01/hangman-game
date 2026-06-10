@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page contact</title>
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+    <header>
+        <h1>Hangman</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="propos.html">À propos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="containerCard formulaire">
+        <h2 id="Formulaire">Formulaire de Contact</h2>
+        <p>Contactez-Nous si vous avez une question ou une réclamation</p>
+        <form id="proposerMotForm" action="#">
+            <p id="messageSucces"></p>
+            <label>Votre nom :</label>
+            <input type="text" id="nom" placeholder="Votre nom">
+            <span class="error n"></span>
+            <label>Votre prénom :</label>
+            <input type="text" id="prénom" placeholder="Votre nom">
+            <span class="error p"></span>
+            <label>Votre email :</label>
+            <input type="email" id="email" placeholder="Votre email">
+            <span class="error e"></span>
+            <label>numéro de Téléphone:</label>
+            <input type="text" id="tel" placeholder="votre numéro de Téléphone">
+            <span class="error tel"></span>
+            <label>message:</label>
+            <textarea id="desc" placeholder="Décrivez brièvement votre mot..."></textarea>
+            <span class="error desc"></span>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    <script src="../js/contact.js"></script>
+</body>
+</html>
